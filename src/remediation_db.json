@@ -1,0 +1,69 @@
+{
+  "Tomato___Early_blight": {
+    "display_name": "Tomato Early Blight",
+    "pathogen": "Alternaria solani (Fungal Pathogen)",
+    "severity": "Moderate (Foliar Target Spots & Defoliation Risk)",
+    "severity_code": "AMBER",
+    "organic_protocol_steps": [
+      "Prune and safely destroy lower infected leaves showing concentric target-board lesions to eliminate spore reservoirs.",
+      "Apply bio-fungicide sprays containing Bacillus subtilis (QST 713 strain) or copper octanoate every 7\u201310 days.",
+      "Incorporate compost tea or Trichoderma harzianum foliage treatments to boost plant systemic leaf immunity.",
+      "Ensure targeted drip irrigation at the root base; avoid overhead sprinkling to minimize canopy dampness."
+    ],
+    "cultural_management_tips": [
+      "Practice a 3-year crop rotation schedule with non-solanaceous crops (e.g., maize, beans, or brassicas).",
+      "Apply organic straw mulch around plant bases to prevent soil-borne spore splashing during rain.",
+      "Maintain adequate plant spacing (24-36 inches) to maximize airflow and canopy ventilation."
+    ]
+  },
+  "Tomato___Late_blight": {
+    "display_name": "Tomato Late Blight",
+    "pathogen": "Phytophthora infestans (Oomycete / Water Mold)",
+    "severity": "Critical (Rapid Destructive Canopy Collapse)",
+    "severity_code": "RED",
+    "organic_protocol_steps": [
+      "Immediately isolate infected plants and remove diseased stems/leaves using sterilized shears (disinfect with 70% isopropyl alcohol).",
+      "Apply preventive organic copper hydroxide or potassium bicarbonate bio-fungicide formulations immediately across foliage.",
+      "Remove heavily compromised entire plants and destroy them in sealed bags; do NOT compost infected tissues.",
+      "Reduce greenhouse humidity below 85% or prune dense foliage to accelerate canopy drying."
+    ],
+    "cultural_management_tips": [
+      "Utilize late-blight resistant tomato cultivars (e.g., Mountain Merit, Defiant PHR, Iron Lady).",
+      "Destroy volunteer tomato and potato plants near field borders that serve as overwintering disease reservoirs.",
+      "Monitor local agricultural weather alerts for high humidity / cool wet conditions favoring spore propagation."
+    ]
+  },
+  "Tomato___healthy": {
+    "display_name": "Healthy Foliage",
+    "pathogen": "None Detected (Optimal Leaf Cellular Structure)",
+    "severity": "Optimal (Healthy)",
+    "severity_code": "GREEN",
+    "organic_protocol_steps": [
+      "Continue standard balanced organic fertilization schedule (NPK 4-4-4 with calcium supplement to prevent blossom end rot).",
+      "Maintain consistent soil moisture management via automated drip irrigation system.",
+      "Routine weekly foliar inspection of lower canopy leaves for early detection of potential stress signs."
+    ],
+    "cultural_management_tips": [
+      "Apply neem oil or insecticidal soap proactively during peak insect vector seasons.",
+      "Maintain rich soil organic matter with well-aged compost applications twice per season.",
+      "Keep garden tools clean and sanitized to maintain pathogen-free garden environment."
+    ]
+  },
+  "UNKNOWN_FALLBACK": {
+    "display_name": "Anomalous Condition / Low Confidence",
+    "pathogen": "Unclassified / Novel Foliar Anomaly",
+    "severity": "Uncertain / Precautionary First-Aid Required",
+    "severity_code": "PURPLE",
+    "organic_protocol_steps": [
+      "Isolate the affected plant sample or leaf zone to prevent potential unconfirmed cross-contamination.",
+      "Apply a gentle bio-safe foliar spray composed of diluted neem oil (0.5%) and mild organic insecticidal soap.",
+      "Collect high-resolution multi-angle photographs under bright natural sunlight and submit to local agricultural extension office.",
+      "Inspect leaf undersides with a 10x hand lens for microscopic pest infestations (spider mites, thrips, or aphids)."
+    ],
+    "cultural_management_tips": [
+      "Avoid synthetic pesticide application until precise microscopic or molecular diagnosis is established.",
+      "Ensure proper root zone drainage and check soil pH (ideal range: 6.0 \u2013 6.8 for tomato crops).",
+      "Sanitize hands and field instruments prior to handling healthy neighboring crops."
+    ]
+  }
+}
